@@ -23,18 +23,20 @@ Badges show GitHub stats — ⭐ stars, latest release date (YYYY/MM/DD) and las
 ## Related awesome lists
 
 - [AIshihzong/awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) ![](https://shvyac.github.io/b/AIshihzong/awesome-reverse-engineer-anything.svg) - Case studies of what AI agents took apart and rebuilt, and which used REA.
-- [morluto/awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/morluto/awesome-reverse-engineering.svg) - Curated reverse-engineering tools and learning resources for binaries, apps, firmware, file formats and protocols.
+- [morluto/awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering) ![](https://shvyac.github.io/b/morluto/awesome-reverse-engineering.svg) - Curated reverse-engineering tools and learning resources for binaries, apps, firmware, file formats and protocols.
 - [zhuyansen/awesome-ai-reverse-engineering](https://github.com/zhuyansen/awesome-ai-reverse-engineering) ![](https://shvyac.github.io/b/zhuyansen/awesome-ai-reverse-engineering.svg) - AI reverse engineering tools for coding agents, each repo read and security-graded.
 
 ## All-in-one agent platforms
 
+- [duty1g/x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/duty1g/x64dbg-mcp-server.svg) - Native MCP plugin for x64dbg (written in Zig) that lets AI assistants set breakpoints, step through code and read memory.
 - [LING71671/open-reverselab](https://github.com/LING71671/open-reverselab) ![](https://shvyac.github.io/b/LING71671/open-reverselab.svg) - MCP platform bundling Ghidra, Frida, x64dbg and Rizin, with 100+ tools and a runnable knowledge base.
 - [morluto/rea](https://github.com/morluto/rea) ![](https://shvyac.github.io/b/morluto/rea.svg) - REA: reverse engineer anything with agents, from app behavior down to native binaries.
+- [sjkim1127/Reversecore_MCP](https://github.com/sjkim1127/Reversecore_MCP) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/sjkim1127/Reversecore_MCP.svg) - Security-first MCP server for agent-driven reverse engineering and malware analysis, built on Radare2, YARA, LIEF and Capstone.
 
 ## IDA Pro + MCP
 
 - [blacktop/ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs) ![](https://shvyac.github.io/b/blacktop/ida-mcp-rs.svg) - Headless IDA Pro MCP server written in Rust.
-- [HexRaysSA/ida-mcp](https://github.com/HexRaysSA/ida-mcp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/HexRaysSA/ida-mcp.svg) - Official IDA MCP server from Hex-Rays.
+- [HexRaysSA/ida-mcp](https://github.com/HexRaysSA/ida-mcp) ![](https://shvyac.github.io/b/HexRaysSA/ida-mcp.svg) - Official IDA MCP server from Hex-Rays.
 - [MeroZemory/ida-multi-mcp](https://github.com/MeroZemory/ida-multi-mcp) ![](https://shvyac.github.io/b/MeroZemory/ida-multi-mcp.svg) - Analyze multiple binaries at once through a single MCP endpoint.
 - [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) ![](https://shvyac.github.io/b/mrexodia/ida-pro-mcp.svg) - The most widely used bridge between IDA Pro and language models via MCP.
 - [P4nda0s/IDA-NO-MCP](https://github.com/P4nda0s/IDA-NO-MCP) ![](https://shvyac.github.io/b/P4nda0s/IDA-NO-MCP.svg) - A lighter, faster alternative to the usual IDA MCP interaction mode.
@@ -42,17 +44,17 @@ Badges show GitHub stats — ⭐ stars, latest release date (YYYY/MM/DD) and las
 ## Ghidra + MCP / CLI
 
 - [akiselev/ghidra-cli](https://github.com/akiselev/ghidra-cli) ![](https://shvyac.github.io/b/akiselev/ghidra-cli.svg) - Headless Ghidra analysis and decompilation from the command line, with JSON output for agents.
-- [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/bethington/ghidra-mcp.svg) - Ghidra MCP server with 200+ tools: GUI plugin plus headless server, batch operations and Docker deployment.
-- [clearbluejar/pyghidra-mcp](https://github.com/clearbluejar/pyghidra-mcp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/clearbluejar/pyghidra-mcp.svg) - Command-line Ghidra MCP server written in Python (PyGhidra).
-- [cyberkaida/reverse-engineering-assistant](https://github.com/cyberkaida/reverse-engineering-assistant) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/cyberkaida/reverse-engineering-assistant.svg) - ReVa: MCP server for reverse engineering tasks in Ghidra.
-- [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/LaurieWired/GhidraMCP.svg) - Popular Ghidra plugin that exposes an open program to LLM clients via MCP.
+- [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) ![](https://shvyac.github.io/b/bethington/ghidra-mcp.svg) - Ghidra MCP server with 200+ tools: GUI plugin plus headless server, batch operations and Docker deployment.
+- [clearbluejar/pyghidra-mcp](https://github.com/clearbluejar/pyghidra-mcp) ![](https://shvyac.github.io/b/clearbluejar/pyghidra-mcp.svg) - Command-line Ghidra MCP server written in Python (PyGhidra).
+- [cyberkaida/reverse-engineering-assistant](https://github.com/cyberkaida/reverse-engineering-assistant) ![](https://shvyac.github.io/b/cyberkaida/reverse-engineering-assistant.svg) - ReVa: MCP server for reverse engineering tasks in Ghidra.
+- [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) ![](https://shvyac.github.io/b/LaurieWired/GhidraMCP.svg) - Popular Ghidra plugin that exposes an open program to LLM clients via MCP.
 - [mrphrazer/ghidra-headless-mcp](https://github.com/mrphrazer/ghidra-headless-mcp) ![](https://shvyac.github.io/b/mrphrazer/ghidra-headless-mcp.svg) - Headless Ghidra MCP server for deep agent-driven analysis.
 
 ## Mobile / Android
 
 - [iBotPeaches/Apktool](https://github.com/iBotPeaches/Apktool) ![](https://shvyac.github.io/b/iBotPeaches/Apktool.svg) - Classic tool for reverse engineering Android APK files.
 - [index-login/MobileRE-Skill](https://github.com/index-login/MobileRE-Skill) ![](https://shvyac.github.io/b/index-login/MobileRE-Skill.svg) - Agent skill set for mobile RE: Frida hooks, unpacking, DEX dumps, Ghidra MCP.
-- [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/zinja-coder/jadx-ai-mcp.svg) - JADX plugin that adds an MCP server for LLM-assisted Android APK analysis.
+- [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) ![](https://shvyac.github.io/b/zinja-coder/jadx-ai-mcp.svg) - JADX plugin that adds an MCP server for LLM-assisted Android APK analysis.
 
 ## Skills for coding agents
 

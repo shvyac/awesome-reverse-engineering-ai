@@ -23,18 +23,20 @@
 ## 関連するawesomeリスト
 
 - [AIshihzong/awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) ![](https://shvyac.github.io/b/AIshihzong/awesome-reverse-engineer-anything.svg) - AIエージェントが分解・再構築した事例集と、REAを実際に使った事例。
-- [morluto/awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/morluto/awesome-reverse-engineering.svg) - バイナリ・アプリ・ファームウェア・ファイル形式・プロトコル向けのリバースエンジニアリングツールと学習リソース集。
+- [morluto/awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering) ![](https://shvyac.github.io/b/morluto/awesome-reverse-engineering.svg) - バイナリ・アプリ・ファームウェア・ファイル形式・プロトコル向けのリバースエンジニアリングツールと学習リソース集。
 - [zhuyansen/awesome-ai-reverse-engineering](https://github.com/zhuyansen/awesome-ai-reverse-engineering) ![](https://shvyac.github.io/b/zhuyansen/awesome-ai-reverse-engineering.svg) - コーディングエージェント向けのAI REツール集。各リポジトリを確認し、安全性を評価しています。
 
 ## オールインワン型エージェント基盤
 
+- [duty1g/x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/duty1g/x64dbg-mcp-server.svg) - Zig製のx64dbg向けネイティブMCPプラグイン。AIアシスタントからブレークポイント設定、ステップ実行、メモリ読み取りが可能。
 - [LING71671/open-reverselab](https://github.com/LING71671/open-reverselab) ![](https://shvyac.github.io/b/LING71671/open-reverselab.svg) - Ghidra・Frida・x64dbg・Rizin をまとめたMCP基盤。100以上のツールと実行可能な知識ベース付き。
 - [morluto/rea](https://github.com/morluto/rea) ![](https://shvyac.github.io/b/morluto/rea.svg) - REA。エージェントでアプリの挙動からネイティブバイナリまで何でもリバースエンジニアリングする。
+- [sjkim1127/Reversecore_MCP](https://github.com/sjkim1127/Reversecore_MCP) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/sjkim1127/Reversecore_MCP.svg) - Radare2・YARA・LIEF・Capstone を土台にした、エージェント向けのセキュリティ重視MCPサーバー。リバースエンジニアリングとマルウェア解析に対応。
 
 ## IDA Pro + MCP
 
 - [blacktop/ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs) ![](https://shvyac.github.io/b/blacktop/ida-mcp-rs.svg) - Rust製のヘッドレスIDA Pro MCPサーバー。
-- [HexRaysSA/ida-mcp](https://github.com/HexRaysSA/ida-mcp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/HexRaysSA/ida-mcp.svg) - Hex-Rays 公式の IDA MCP サーバー。
+- [HexRaysSA/ida-mcp](https://github.com/HexRaysSA/ida-mcp) ![](https://shvyac.github.io/b/HexRaysSA/ida-mcp.svg) - Hex-Rays 公式の IDA MCP サーバー。
 - [MeroZemory/ida-multi-mcp](https://github.com/MeroZemory/ida-multi-mcp) ![](https://shvyac.github.io/b/MeroZemory/ida-multi-mcp.svg) - 1つのMCPエンドポイントで複数バイナリを同時に解析。
 - [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) ![](https://shvyac.github.io/b/mrexodia/ida-pro-mcp.svg) - IDA Pro と言語モデルをMCPでつなぐ、最も広く使われているブリッジ。
 - [P4nda0s/IDA-NO-MCP](https://github.com/P4nda0s/IDA-NO-MCP) ![](https://shvyac.github.io/b/P4nda0s/IDA-NO-MCP.svg) - 一般的なIDA MCPより軽く高速な代替手段。
@@ -42,17 +44,17 @@
 ## Ghidra + MCP / CLI
 
 - [akiselev/ghidra-cli](https://github.com/akiselev/ghidra-cli) ![](https://shvyac.github.io/b/akiselev/ghidra-cli.svg) - コマンドラインからヘッドレスで解析・逆コンパイルし、エージェント向けにJSON出力。
-- [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/bethington/ghidra-mcp.svg) - 200以上のツールを備えたGhidra MCPサーバー。GUIプラグインとヘッドレスサーバー、バッチ操作、Docker対応。
-- [clearbluejar/pyghidra-mcp](https://github.com/clearbluejar/pyghidra-mcp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/clearbluejar/pyghidra-mcp.svg) - Python(PyGhidra)製のコマンドライン型Ghidra MCPサーバー。
-- [cyberkaida/reverse-engineering-assistant](https://github.com/cyberkaida/reverse-engineering-assistant) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/cyberkaida/reverse-engineering-assistant.svg) - ReVa。Ghidraでのリバースエンジニアリング作業向けMCPサーバー。
-- [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/LaurieWired/GhidraMCP.svg) - 開いているプログラムをMCP経由でLLMクライアントに公開する、人気のGhidraプラグイン。
+- [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) ![](https://shvyac.github.io/b/bethington/ghidra-mcp.svg) - 200以上のツールを備えたGhidra MCPサーバー。GUIプラグインとヘッドレスサーバー、バッチ操作、Docker対応。
+- [clearbluejar/pyghidra-mcp](https://github.com/clearbluejar/pyghidra-mcp) ![](https://shvyac.github.io/b/clearbluejar/pyghidra-mcp.svg) - Python(PyGhidra)製のコマンドライン型Ghidra MCPサーバー。
+- [cyberkaida/reverse-engineering-assistant](https://github.com/cyberkaida/reverse-engineering-assistant) ![](https://shvyac.github.io/b/cyberkaida/reverse-engineering-assistant.svg) - ReVa。Ghidraでのリバースエンジニアリング作業向けMCPサーバー。
+- [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) ![](https://shvyac.github.io/b/LaurieWired/GhidraMCP.svg) - 開いているプログラムをMCP経由でLLMクライアントに公開する、人気のGhidraプラグイン。
 - [mrphrazer/ghidra-headless-mcp](https://github.com/mrphrazer/ghidra-headless-mcp) ![](https://shvyac.github.io/b/mrphrazer/ghidra-headless-mcp.svg) - エージェントによる深い解析のためのヘッドレスGhidra MCPサーバー。
 
 ## モバイル / Android
 
 - [iBotPeaches/Apktool](https://github.com/iBotPeaches/Apktool) ![](https://shvyac.github.io/b/iBotPeaches/Apktool.svg) - Android APK のリバースエンジニアリングの定番ツール。
 - [index-login/MobileRE-Skill](https://github.com/index-login/MobileRE-Skill) ![](https://shvyac.github.io/b/index-login/MobileRE-Skill.svg) - モバイルRE向けのエージェントスキル集。Frida hook、脱殻、DEXダンプ、Ghidra MCP。
-- [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/zinja-coder/jadx-ai-mcp.svg) - JADXにMCPサーバーを組み込み、LLMによるAndroid APK解析を可能にするプラグイン。
+- [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) ![](https://shvyac.github.io/b/zinja-coder/jadx-ai-mcp.svg) - JADXにMCPサーバーを組み込み、LLMによるAndroid APK解析を可能にするプラグイン。
 
 ## コーディングエージェント向けスキル
 
